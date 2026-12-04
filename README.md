@@ -6,9 +6,9 @@ Most of my professional code lives in private repositories, so here is what it i
 
 ## Work
 
-- **[patriarchate.ge](https://patriarchate.ge/)**: the official site of the Patriarchate of Georgia, used by about 90,000 people in its first four months. I built the entire frontend (React 19, Inertia.js, Laravel), the church-calendar subsystem and its public API. Tested with Vitest and Playwright.
+- **[patriarchate.ge](https://patriarchate.ge/)**: the official site of the Patriarchate of Georgia, used by about 90,000 people in its first four months. I built the entire frontend (React 19, Inertia.js), the church-calendar subsystem and its public API. Tested with Vitest and Playwright.
 - **[Sfor.trade](https://www.sfor.trade/)**: a crypto exchange in active development. I am its only frontend developer: trading screen, wallets, peer-to-peer trading, identity verification, and a right-to-left layout for Arabic (React, TypeScript, Redux-Saga).
-- **University ERP**: backend of Ilia State University's ERP system (Laravel, MySQL). This is my full-time job.
+- **University ERP**: backend of Ilia State University's ERP system. This is my full-time job.
 
 More detail on [datokadaria.ge](https://www.datokadaria.ge/).
 
