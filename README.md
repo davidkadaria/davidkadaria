@@ -1,31 +1,44 @@
-# Hi there! 👋
+# Dato Kadaria
 
-I'm David Kadaria, a passionate Full Stack Web Developer from Georgia. Welcome to my GitHub profile! Here's a bit about me:
+Full-stack developer from Tbilisi, Georgia. I build interfaces with React, Next.js and TypeScript, and the APIs behind them with PHP and Laravel or Node.js.
 
-## About Me
-Originally from the beautiful country of Georgia, I've been tinkering with digital stuff for over five years now. My journey into the world of digital creation began quite unexpectedly back in 2018. I stumbled upon the fascinating realm of making things online, and I was immediately hooked. Starting with the basics, I slowly but steadily learned the ropes, picking up new skills and techniques along the way.
+Most of my professional code lives in private repositories, so here is what it is.
 
-I'm someone who loves to get creative and dive into projects headfirst. Whether it's designing a user-friendly interface or brainstorming ideas for a new project, I thrive on the excitement of turning concepts into reality. Beyond the digital world, I'm also passionate about using my skills to make a positive impact in the community.
+## Work
 
-## My Favorite Tools
-Here are some of the tools and technologies I love working with:
+- **[patriarchate.ge](https://patriarchate.ge/)**: the official site of the Patriarchate of Georgia, used by about 90,000 people in its first four months. I built the entire frontend (React 19, Inertia.js, Laravel), the church-calendar subsystem and its public API. Tested with Vitest and Playwright.
+- **[Sfor.trade](https://www.sfor.trade/)**: a crypto exchange in active development. I am its only frontend developer: trading screen, wallets, peer-to-peer trading, identity verification, and a right-to-left layout for Arabic (React, TypeScript, Redux-Saga).
+- **University ERP**: backend of Ilia State University's ERP system (Laravel, MySQL). This is my full-time job.
 
-### Web Development:
-HTML | CSS | Sass | JavaScript | TypeScript | Flow.js | React.js | Next.js | Gatsby.js
+More detail on [datokadaria.ge](https://www.datokadaria.ge/).
 
-### Version Control:
-Git | GitHub
+## Georgian translations
 
-### Backend:
-Node.js | Express.js | Python | Django | Django REST Framework | Flask | PHP | Laravel
+Most developer documentation exists only in English. I translate the texts I find helpful into Georgian.
 
-### Web scraping:
-Selenium | Requests | BeautifulSoup
+| Work | Status |
+|---|---|
+| [Airbnb CSS / Sass Style Guide](https://github.com/davidkadaria/css-style-guide) | Linked from [airbnb/css](https://github.com/airbnb/css#translation) |
+| [RegexLearn.com](https://regexlearn.com/) | Merged, live on the site |
+| [Git Style Guide](https://github.com/davidkadaria/git-style-guide) | Published |
+| [Idiomatic CSS](https://github.com/davidkadaria/idiomatic-css) | Published |
+| [The Hacker Manifesto](https://www.hackermanifesto.ge) | Published |
+| [sqlmap README](https://github.com/sqlmapproject/sqlmap/blob/master/doc/translations/README-ka-GE.md) | In the official repository |
+| [Flexbox Froggy](https://github.com/thomaspark/flexboxfroggy/pull/301) | Pull request open |
+| [Grid Garden](https://github.com/thomaspark/gridgarden/pull/203) | Pull request open |
 
-## Other GitHub Profiles
-- [Q4D4](https://www.github.com/q4d4)
-- [DatNet13](https://www.github.com/DatNet13)
+## Side projects
 
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/q4d4/) or [Twitter](https://twitter.com/DavidKadaria)!
+- **[galaktioni.ge](https://galaktioni.ge)**: a web edition of Galaktion Tabidze's 1919 poetry collection, 86 poems, built as a facsimile of the printed book. Search, bookmarks, a night mode, and readers can send corrections. Next.js, TypeScript, hand-written CSS. [Source](https://github.com/davidkadaria/CRANE-AUX-FLEURS-ARTISTIQUES).
+- **[lifewithlouie.ge](https://www.lifewithlouie.ge)**: a static streaming site for the Georgian dub of a 90s cartoon, with a Georgian player interface and resume-where-you-stopped. Next.js, TypeScript. [Source](https://github.com/davidkadaria/life-with-louie-ge).
 
-Let's collaborate and build something amazing together! 🚀
+## Tools
+
+**Frontend:** React, Next.js, TypeScript, Inertia.js, CSS (BEM, OOCSS), Sass  
+**Testing:** Vitest, Testing Library, Playwright  
+**Backend:** PHP, Laravel, Node.js, Express, MySQL, PostgreSQL  
+**Also:** Python, Docker, Linux, Git
+
+## Contact
+
+[datokadaria.ge](https://www.datokadaria.ge/) | [LinkedIn](https://www.linkedin.com/in/dato-kadaria/)
