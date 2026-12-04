@@ -14,7 +14,7 @@ More detail on [datokadaria.ge](https://www.datokadaria.ge/).
 
 ## Georgian translations
 
-Most developer documentation exists only in English. I translate the texts I find helpful into Georgian.
+Most developer documentation exists only in English. I translate the texts that matter most to me into Georgian.
 
 | Work | Status |
 |---|---|
